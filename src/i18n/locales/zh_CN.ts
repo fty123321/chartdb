@@ -302,8 +302,7 @@ export const zh_CN: LanguageTranslation = {
             redo: '重做',
             reorder_diagram: '自动排列关系图',
             clear_custom_type_highlight: '清除 "{{typeName}}" 的高亮',
-            custom_type_highlight_tooltip:
-                '正在高亮 "{{typeName}}" - 点击清除',
+            custom_type_highlight_tooltip: '正在高亮 "{{typeName}}" - 点击清除',
             highlight_overlapping_tables: '突出显示重叠的表',
             filter: '筛选表',
         },
@@ -461,8 +460,7 @@ export const zh_CN: LanguageTranslation = {
             export: '导出',
             error: {
                 title: '导出关系图时出错',
-                description:
-                    '出现错误，需要帮助？ 请联系 support@chartdb.io',
+                description: '出现错误，需要帮助？ 请联系 support@chartdb.io',
             },
         },
 
