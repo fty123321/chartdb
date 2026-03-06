@@ -41,9 +41,8 @@ export const zh_CN: LanguageTranslation = {
                 theme: '主题',
                 show_dependencies: '展示依赖',
                 hide_dependencies: '隐藏依赖',
-                // TODO: Translate
-                show_minimap: 'Show Mini Map',
-                hide_minimap: 'Hide Mini Map',
+                show_minimap: '显示小地图',
+                hide_minimap: '隐藏小地图',
             },
             backup: {
                 backup: '备份',
@@ -119,12 +118,10 @@ export const zh_CN: LanguageTranslation = {
                 add_view: '添加视图',
                 filter: '筛选',
                 collapse: '全部折叠',
-                // TODO: Translate
-                clear: 'Clear Filter',
-                no_results: 'No tables found matching your filter.',
-                // TODO: Translate
-                show_list: 'Show Table List',
-                show_dbml: 'Show DBML Editor',
+                clear: '清除筛选',
+                no_results: '未找到符合筛选条件的表。',
+                show_list: '显示表列表',
+                show_dbml: '显示DBML编辑器',
                 all_hidden: '所有表格已隐藏',
                 show_all: '显示全部',
 
@@ -150,11 +147,9 @@ export const zh_CN: LanguageTranslation = {
                         comments: '注释',
                         no_comments: '空',
                         delete_field: '删除字段',
-                        // TODO: Translate
-                        default_value: 'Default Value',
-                        no_default: 'No default',
-                        // TODO: Translate
-                        character_length: 'Max Length',
+                        default_value: '默认值',
+                        no_default: '无默认值',
+                        character_length: '最大长度',
                         precision: '精度',
                         scale: '小数位',
                     },
@@ -175,7 +170,7 @@ export const zh_CN: LanguageTranslation = {
                         change_schema: '更改模式',
                         add_field: '添加字段',
                         add_index: '添加索引',
-                        duplicate_table: 'Duplicate Table', // TODO: Translate
+                        duplicate_table: '复制表',
                         delete_table: '删除表',
                     },
                 },
@@ -306,10 +301,9 @@ export const zh_CN: LanguageTranslation = {
             undo: '撤销',
             redo: '重做',
             reorder_diagram: '自动排列关系图',
-            // TODO: Translate
-            clear_custom_type_highlight: 'Clear highlight for "{{typeName}}"',
+            clear_custom_type_highlight: '清除 "{{typeName}}" 的高亮',
             custom_type_highlight_tooltip:
-                'Highlighting "{{typeName}}" - Click to clear',
+                '正在高亮 "{{typeName}}" - 点击清除',
             highlight_overlapping_tables: '突出显示重叠的表',
             filter: '筛选表',
         },
@@ -332,8 +326,7 @@ export const zh_CN: LanguageTranslation = {
                     button_text: 'SSMS 说明',
                     title: '说明',
                     step_1: '前往 工具 > 选项 > 查询结果 > SQL Server。',
-                    // TODO: Add translations
-                    step_2: '如果您使用“Result to Grid”功能，请将非 XML 数据的最大提取字符数更改为 9999999。',
+                    step_2: '如果您使用"Result to Grid"功能，请将非 XML 数据的最大提取字符数更改为 9999999。',
                 },
                 instructions_link: '需要帮助？看看如何操作',
                 check_script_result: '检查脚本结果',
@@ -426,12 +419,11 @@ export const zh_CN: LanguageTranslation = {
             scale_4x: '4x (最佳质量)',
             cancel: '取消',
             export: '导出',
-            // TODO: Translate
-            advanced_options: 'Advanced Options',
-            pattern: 'Include background pattern',
-            pattern_description: 'Add subtle grid pattern to background.',
-            transparent: 'Transparent background',
-            transparent_description: 'Remove background color from image.',
+            advanced_options: '高级选项',
+            pattern: '包含背景图案',
+            pattern_description: '添加微妙的网格图案到背景。',
+            transparent: '透明背景',
+            transparent_description: '移除图片的背景颜色。',
         },
 
         new_table_schema_dialog: {
@@ -467,11 +459,10 @@ export const zh_CN: LanguageTranslation = {
             format_json: 'JSON',
             cancel: '取消',
             export: '导出',
-            // TODO: translate
             error: {
-                title: 'Error exporting diagram',
+                title: '导出关系图时出错',
                 description:
-                    'Something went wrong. Need help? support@chartdb.io',
+                    '出现错误，需要帮助？ 请联系 support@chartdb.io',
             },
         },
 
@@ -486,18 +477,17 @@ export const zh_CN: LanguageTranslation = {
                     '关系图 JSON 无效，请检查 JSON 后重试。需要帮助？ 联系 support@chartdb.io',
             },
         },
-        // TODO: Translate
         import_dbml_dialog: {
-            example_title: 'Import Example DBML',
-            title: 'Import DBML',
-            description: 'Import a database schema from DBML format.',
-            import: 'Import',
-            cancel: 'Cancel',
-            skip_and_empty: 'Skip & Empty',
-            show_example: 'Show Example',
+            example_title: '导入示例 DBML',
+            title: '导入 DBML',
+            description: '从 DBML 格式导入数据库架构。',
+            import: '导入',
+            cancel: '取消',
+            skip_and_empty: '跳过并清空',
+            show_example: '显示示例',
             error: {
-                title: 'Error',
-                description: 'Failed to parse DBML. Please check the syntax.',
+                title: '错误',
+                description: 'DBML 解析失败，请检查语法。',
             },
         },
         relationship_type: {
@@ -517,9 +507,9 @@ export const zh_CN: LanguageTranslation = {
 
         table_node_context_menu: {
             edit_table: '编辑表',
-            duplicate_table: 'Duplicate Table', // TODO: Translate
+            duplicate_table: '复制表',
             delete_table: '删除表',
-            add_relationship: 'Add Relationship', // TODO: Translate
+            add_relationship: '添加关系',
         },
 
         canvas: {
